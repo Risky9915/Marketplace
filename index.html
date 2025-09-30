@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Taka Tiki</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header>
+    <h1><span style="color:#5325d3;">TAKA</span><span style="color:#4a84ee;">TIKI</span></h1>
+    <div class="cart">
+      🛒 <span id="cart-count">0</span> item
+    </div>
+  </header>
+
+  <section class="filter-bar">
+    <button onclick="filterProducts('all')">Semua</button>
+    <button onclick="filterProducts('musik')">Earbuds</button>
+    <button onclick="filterProducts('komputer')">Komputer & Aksesoris</button>
+    <button onclick="filterProducts('sepatu')">Sepatu</button>
+  </section>
+
+  <section class="product-grid" id="product-grid">
+    <!-- Produk diisi via JS -->
+  </section>
+
+  <section class="checkout-form">
+    <h3>Informasi Penerima</h3>
+    <input type="text" id="nama" placeholder="Nama Lengkap" required />
+    <input type="text" id="alamat" placeholder="Alamat Lengkap" required />
+    <input type="tel" id="telepon" placeholder="Nomor WhatsApp" required />
+    <button onclick="checkout()" class="checkout-btn">Checkout via WhatsApp</button>
+  </section>
+
+  <footer>
+    <p>&copy; 2025 TokoModern - All rights reserved.</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
